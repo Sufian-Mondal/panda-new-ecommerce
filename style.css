@@ -1,0 +1,488 @@
+* {
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+img {
+  max-width: 100%;
+}
+.container {
+  max-width: 1128px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* heade design start  */
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  margin-bottom: 49px;
+}
+
+/* hero design start */
+
+.main-hero {
+  background-color: #feeae9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 64px;
+  padding: 38px 49px 39px 53px;
+  border-radius: 8px;
+  margin-bottom: 60px;
+}
+.left-content {
+  flex-basis: 60%;
+}
+.right-content {
+  flex-basis: 40%;
+}
+.product-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 56px;
+  font-weight: bold;
+  color: #1f1f1f;
+  margin-bottom: 8px;
+}
+.product-details {
+  font-family: "inter";
+  font-size: 23px;
+  font-weight: 400;
+  color: #4e4e4e;
+  margin-bottom: 8px;
+}
+.product-price {
+  font-family: "Poppins", sans-serif;
+  font-size: 41px;
+  font-weight: 600;
+  color: #ff136f;
+  margin-bottom: 8px;
+}
+.button {
+  background-color: #ff136f;
+  display: inline-flex;
+  border-radius: 6px;
+}
+.button a {
+  padding: 14px 20px;
+  text-decoration: none;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+/* hero design end */
+
+/* category section design start */
+.category-cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 26px;
+}
+.card-watch {
+  flex-basis: 33.33%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 77px;
+  background-color: #ff9c35;
+  padding: 30px;
+  border-radius: 6px;
+}
+.card-bag {
+  flex-basis: 33.33%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 77px;
+  background-color: #ff136f;
+  padding: 30px;
+  border-radius: 6px;
+}
+.card-shoe {
+  flex-basis: 33.33%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 77px;
+  background-color: #3f07f8;
+  padding: 30px;
+  border-radius: 6px;
+}
+.category-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #1f1f1f;
+  margin-bottom: 24px;
+}
+.category-name {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #ffffff;
+}
+.main-category {
+  margin-bottom: 98px;
+}
+
+/* shoes section design start */
+.shoe-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #1f1f1f;
+  margin-bottom: 24px;
+}
+.product-grid {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  padding: 30px 20px;
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-container {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.image-container img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.product-info h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.product-info p {
+  font-family: "inter";
+  font-size: 16px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.price {
+  font-family: "Poppins", sans-serif;
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.buy-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+  background-color: #333;
+}
+.shoe-product-main {
+  margin-bottom: 98px;
+}
+
+/* bagpack desgin start */
+
+.bagpack-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #1f1f1f;
+  margin-bottom: 24px;
+}
+.product-grid {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  padding: 30px 20px;
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.image-container {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.image-container img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Text Content */
+.product-info h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.product-info p {
+  font-family: "inter";
+  font-size: 16px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.bg-product-price {
+  font-family: "Poppins", sans-serif;
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #000;
+}
+
+.buy-btn {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+  background-color: #333;
+}
+.bagpack-product-main {
+  margin-bottom: 141px;
+}
+
+/* bagpack design end */
+
+/* footer design start */
+
+.footer-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer-main-inner {
+  width: 1128px;
+  background-color: #fff0f0;
+  padding: 146px 246px;
+}
+
+.newsletter-container {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+}
+
+h2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 30px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+p {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.signup-form {
+  display: flex;
+  justify-content: center;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+input[type="email"] {
+  flex: 1;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 5px 0 0 5px;
+  outline: none;
+  font-size: 16px;
+  color: #333;
+}
+
+input[type="email"]::placeholder {
+  color: #ccc;
+}
+
+button {
+  background-color: #ff3385;
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e62e77;
+}
+
+/* --- RESPONSIVE DESIGN START --- */
+
+/* 1. Large Laptops / Desktop (Adjusting the main container) */
+@media screen and (max-width: 1200px) {
+  .container {
+    padding: 0 30px;
+  }
+  .footer-main-inner {
+    width: 100%;
+    padding: 80px 40px;
+  }
+}
+
+/* 2. Tablets (iPad/Tablets - 992px and below) */
+@media screen and (max-width: 992px) {
+  .main-hero {
+    flex-direction: column; /* Stacks image and text */
+    text-align: center;
+    gap: 30px;
+    padding: 40px;
+  }
+
+  .left-content,
+  .right-content {
+    flex-basis: 100%;
+  }
+
+  .product-heading {
+    font-size: 42px;
+  }
+
+  .category-cards {
+    flex-wrap: wrap; /* Allows cards to wrap to next line */
+  }
+
+  .card-watch,
+  .card-bag,
+  .card-shoe {
+    flex-basis: 45%; /* Two cards per row on tablets */
+    gap: 20px;
+  }
+}
+
+/* 3. Mobile Devices (Phones - 768px and below) */
+@media screen and (max-width: 768px) {
+  .main-header {
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: 30px;
+  }
+
+  .product-heading {
+    font-size: 32px;
+  }
+
+  .product-details {
+    font-size: 18px;
+  }
+
+  /* Stack Category Cards vertically */
+  .card-watch,
+  .card-bag,
+  .card-shoe {
+    flex-basis: 100%;
+    justify-content: space-around;
+  }
+
+  /* Product Grids - stack them */
+  .product-card {
+    flex-basis: 100%;
+    min-width: 100%;
+  }
+
+  /* Newsletter Form adjustment */
+  .signup-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  input[type="email"] {
+    border-radius: 5px;
+  }
+
+  button {
+    border-radius: 5px;
+    width: 100%;
+  }
+
+  .footer-main-inner {
+    padding: 60px 20px;
+  }
+}
+
+/* 4. Small Mobile (480px and below) */
+@media screen and (max-width: 480px) {
+  .product-heading {
+    font-size: 28px;
+  }
+
+  .category-name,
+  .shoe-heading,
+  .bagpack-heading {
+    font-size: 24px;
+  }
+}
